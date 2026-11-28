@@ -35,15 +35,14 @@
 
 ### 📫 Connect
 
-<!-- Replace the placeholder links below with your actual LinkedIn, Portfolio, and Email -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+  <a href="https://www.linkedin.com/in/gustavo-saturnino">
     <img src="https://img.shields.io/badge/LinkedIn-471BA6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/Gussatt/portfolio">
     <img src="https://img.shields.io/badge/Portfolio-1F1F1F?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="mailto:YOUR-EMAIL@example.com">
+  <a href="mailto:gustavoasaturnino@gmail.com">
     <img src="https://img.shields.io/badge/Email-471BA6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
