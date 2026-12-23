@@ -27,9 +27,10 @@
 
 | Project | Stack | What it does |
 | :--- | :--- | :--- |
-| [**sheeting**](https://github.com/Gussatt/sheeting) | TypeScript | Personal finance sheet clone built with modern TypeScript |
-| [**second-brain**](https://github.com/Gussatt/second-brain) | Python | Personal knowledge & notes system for organizing ideas |
-| [**healthcheck**](https://github.com/Gussatt/healthcheck) | HTML / JS | Quick power & status checker for FATEC-SP |
+| [**Prumo**](https://github.com/Gussatt/prumo) | TypeScript | Local-first personal finance app with multi-month cashflow projections |
+| [**univesp-cli**](https://github.com/Gussatt/univesp-cli) | Python | CLI for pulling courses, grades, deadlines, and materials from AVA UNIVESP |
+| [**Second Brain**](https://github.com/Gussatt/second-brain) | Python / Bash | Personal knowledge base & LLM-wiki template for Obsidian |
+| [**FATEC SP Healthcheck**](https://github.com/Gussatt/healthcheck) | HTML / JS | Power outage & status checker for FATEC-SP |
 
 ---
 
